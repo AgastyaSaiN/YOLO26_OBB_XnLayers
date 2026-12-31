@@ -1,0 +1,34 @@
+# Simple OBB: only the code and the instructions go into git.
+
+# What you put in (models and pictures); the empty folders and the README.txt are kept
+/put_pt_files_here/*
+/put_calibration_pictures_here/*
+/put_test_pictures_here/*
+!/put_*_here/.gitkeep
+!/put_*_here/README.txt
+
+# What the scripts make
+/results/
+/work/
+
+# Model and array files, wherever they are
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.npy
+*.npz
+
+# Python environments and caches
+.venv*/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Logs, editor and system files
+*.log
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
